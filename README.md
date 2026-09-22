@@ -5,10 +5,10 @@
 ## 어디에 넣나
 
 ```
-src/main/java/org/example/domain/    ← 여기에 엔티티를 넣는다
+src/main/java/org/example/ch04/    ← 여기에 엔티티를 넣는다
 ```
 
-**패키지는 반드시 `org.example.domain` 이어야 한다.**
+**패키지는 반드시 `org.example.ch04` 이어야 한다.**
 수업 프로젝트에서 복사해 왔다면 IntelliJ 에서 패키지를 우클릭 → `Refactor` → `Rename` 으로 바꾼다.
 
 ## 채점

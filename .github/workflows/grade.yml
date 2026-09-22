@@ -38,8 +38,8 @@ jobs:
             echo
             echo "정상입니다. 엔티티를 아직 안 옮겼을 때 나오는 안내입니다."
             echo
-            echo '- `src/main/java/org/example/domain/` 아래에 실전예제 클래스를 넣으세요.'
-            echo '- 패키지는 반드시 `org.example.domain` 이어야 합니다.'
+            echo '- `src/main/java/org/example/ch04/` 아래에 실전예제 클래스를 넣으세요.'
+            echo '- 패키지는 반드시 `org.example.ch04` 이어야 합니다.'
             echo '- 넣고 push 하면 자동으로 채점됩니다.'
           } >> "$GITHUB_STEP_SUMMARY"
 
